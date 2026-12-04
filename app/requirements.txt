@@ -1,4 +1,4 @@
-scikit
+scikit==1.6.1
 streamlit
 pandas
 numpy
